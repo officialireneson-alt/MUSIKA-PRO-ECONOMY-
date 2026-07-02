@@ -1,0 +1,6 @@
+{
+  "name": "Musika Economy",
+  "description": "A creator-first digital marketplace for Zimbabwe and Africa to sell, stream, and distribute digital products with an automated royalty wallet system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

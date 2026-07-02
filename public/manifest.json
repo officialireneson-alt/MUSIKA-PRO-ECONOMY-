@@ -1,0 +1,18 @@
+{
+  "name": "Musika Economy",
+  "short_name": "Musika",
+  "description": "Zimbabwe Creator Digital Marketplace & Royalty Split Ledger",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#10b981",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/src/assets/images/pwa_icon_512_1782880323108.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
